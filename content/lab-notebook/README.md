@@ -30,7 +30,7 @@ calculations/
 ## The contract (how a calculation gets logged)
 
 1. **One topic = one question.** Name the folder a short kebab-case
-   slug of the question (`projected-schrodinger`), not of the method.
+   slug of the question (`<question-slug>`), not of the method.
 2. **Copy `TEMPLATE.md`** to `<topic>/README.md` and fill **every**
    metadata field — date, session, version-context, scripts, runs,
    ground truth, verdict. An unfilled field is a hole in provenance.

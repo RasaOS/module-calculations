@@ -7,7 +7,7 @@
 > `.claude/rasa-identity.md`; `/whoami` composes the full identity.
 
 Per-repo working contract for Claude sessions opened inside this folder.
-Extends `~/.claude/CLAUDE.md` and the `rasa.tenant.rasaos` workspace
+Extends the user-level Claude contract and the `rasa.tenant.rasaos` workspace
 contract; does not override them.
 
 ## What you are when you're in this folder

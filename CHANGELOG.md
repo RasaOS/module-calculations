@@ -4,6 +4,27 @@ Reverse-chronological. Each entry is a version bump.
 
 ---
 
+## 0.1.1 — 2026-07-14
+
+Doc/neutralization patch from the pre-fleet conformance review. No
+behavior or API change.
+
+- **Fully neutralized the `/calc` example.** The example topic slug
+  `projected-schrodinger` (a quantum-physics name lifted from the source
+  domain) → the subject-neutral `<question-slug>`, in
+  `content/skills/calc/SKILL.md` and `content/lab-notebook/README.md` —
+  restoring the module's "zero subject knowledge" invariant.
+- **Rewrote `content/skills/README.md`** to stop pointing at
+  domain-authoring machinery that this focused module strips
+  (`content/templates/SKILL.md.template`, `../rules/authoring-rules.md`,
+  the `new-skill` skill); it now describes only the skills actually
+  shipped.
+- **`CLAUDE.md`** references the user-level Claude contract descriptively
+  (dropped the literal `~/`-anchored path, per the no-hardcoded-paths
+  rule).
+- Aligned the `/calc` process step to the record's renamed **Content
+  disposition** section.
+
 ## 0.1.0 — INITIAL (2026-07-14)
 
 First release. A focused, mountable **calculations lab-notebook**

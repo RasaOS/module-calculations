@@ -1,7 +1,7 @@
 # `skills/` — skill conventions
 
 A **skill** is a named, invokable capability a Claude session runs on
-request (e.g. `/onboard`, `/sync`). Each skill is one folder holding a
+request (e.g. `/calc`, `/sync`). Each skill is one folder holding a
 `SKILL.md`; scripts and templates live alongside it when the skill has
 deterministic plumbing.
 
@@ -15,14 +15,11 @@ skills/
 
 ## `SKILL.md` shape
 
-**The canonical skeleton lives at `content/templates/SKILL.md.template`
-— copy it; don't freehand.** `bin/check-shape` enforces the shape:
-frontmatter `name` (== the folder) + a substantive `description`, and
-the required sections `## Behavior contract`, `## Process`,
-`## What NOT to do`, `## Done when`. Extra sections (`Output shape`,
-`When NOT to use`, …) are welcome — the required set is a floor. The
-full lifecycle (template → fill → validate → register → record) is in
-`../rules/authoring-rules.md`.
+`bin/check-shape` enforces the shape: frontmatter `name` (== the folder)
++ a substantive `description`, and the required sections
+`## Behavior contract`, `## Process`, `## What NOT to do`, `## Done when`.
+Extra sections (`Output shape`, `When NOT to use`, …) are welcome — the
+required set is a floor.
 
 What each required section is *for*:
 
@@ -44,12 +41,12 @@ What each required section is *for*:
   that in a script and let `SKILL.md` own the judgment. Three tiers:
   **none** (pure AI), **partial** (script plumbs, AI synthesizes),
   **full** (script end-to-end, AI just routes).
-- **Domain-agnostic here; subject-aware in forks.** Starter skills in
-  `rasa.domain.core` reference only the Element contract. A fork's own
-  skills may reference the fork's subject freely.
-- **Consent is explicit.** A skill that mutates files says so and
-  never auto-commits — edits land in the working tree for the user to
-  review.
+- **Consent is explicit.** A skill that mutates files says so and never
+  auto-commits — edits land in the working tree for the user to review.
 
-Use the `new-skill` skill to scaffold a new one that already follows
-these conventions.
+## What ships here
+
+The inherited Element-mechanics skills — `/sync` (smart-pull upstream
+changes) and `/promote` (smart-push local changes) via the
+`kit/<element>/` clone (SA-024), and `/whoami` (the composed RasaOS
+identity, SA-025) — plus this Element's own capability skill(s).

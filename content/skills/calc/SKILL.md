@@ -30,7 +30,7 @@ scaffold + the discipline.
 ## Behavior contract
 
 - **One topic = one question.** Slug the folder from the *question*
-  (`projected-schrodinger`), not the method. A follow-up question is a
+  (`<question-slug>`), not the method. A follow-up question is a
   new topic that cross-links, not a pile-on.
 - **No orphan numbers.** If a numerical claim is about to be quoted in
   conversation, the Element's content, or a commit message, its script
@@ -68,7 +68,7 @@ scaffold + the discipline.
    captures, added to the record's `runs:` list — never overwritten.
 4. **Fill the record** — all frontmatter fields, all body sections
    (Question / Method / Ground truth / Key results / Interpretation /
-   Canon disposition / Reproduce).
+   Content disposition / Reproduce).
 5. **Add the ledger index row** in `calculations/README.md` (newest
    first): topic, date, status, question, verdict.
 6. **Coupling back to the Element's content:** if the result changes the
